@@ -76,12 +76,6 @@ if core.settings:get_bool("supp_animalworld", true) then
 	end
 end
 
-if core.settings:get_bool("supp_nssm", true) then
-	if core.get_modpath("nssm") then
-		dofile(path .. "/nssm.lua")
-	end
-end
-
 
 
 
